@@ -1,0 +1,31 @@
+# ============================================
+# 1MillPhil Portal — Environment Variables
+# ============================================
+# Save this file as .env.local in the project root
+# NEVER commit this file to Git
+# ============================================
+
+# --- Supabase (public, safe for browser) ---
+NEXT_PUBLIC_SUPABASE_URL=https://wzhkkwrzpstvelapxyax.supabase.co
+NEXT_PUBLIC_SUPABASE_ANON_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Ind6aGtrd3J6cHN0dmVsYXB4eWF4Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzUzNTI5NzksImV4cCI6MjA5MDkyODk3OX0.8qmffcq-VDB6DGhLTSRJEJ_l1Sx46BJQrfZwZdlnIGw
+
+# --- Supabase (server-side only, SENSITIVE) ---
+SUPABASE_SERVICE_ROLE_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Ind6aGtrd3J6cHN0dmVsYXB4eWF4Iiwicm9sZSI6InNlcnZpY2Vfcm9sZSIsImlhdCI6MTc3NTM1Mjk3OSwiZXhwIjoyMDkwOTI4OTc5fQ.a7fxlu27HVtM82Cf0eUb5axa_4iR1--VSOsMX6Uzd7Y
+
+# --- Cloudflare Turnstile (CAPTCHA) ---
+# Get from: cloudflare.com → Turnstile → Add Widget → apply.1millphil.com
+NEXT_PUBLIC_TURNSTILE_SITE_KEY=0x4AAAAAAC0wxXXSj2KuxBJQ
+TURNSTILE_SECRET_KEY=0x4AAAAAAC0wxdYq-TBvXqdx7XcACL9BOFo
+
+# --- AssemblyAI (video transcription) ---
+# Get from: assemblyai.com → Dashboard → API Key
+ASSEMBLYAI_API_KEY=2eff9915321f410db291b5355ae48e59
+
+# --- Google Gemini API (AI summarization) ---
+# Get from: aistudio.google.com → Get API Key
+GOOGLE_GEMINI_API_KEY=AIzaSyAK2yHa42YraAhm2UDN1ECSEY54kmRTF9k
+
+# --- SendGrid (optional, transactional email) ---
+# Get from: sendgrid.com → Settings → API Keys
+# Skip if using Supabase default email
+SENDGRID_API_KEY=
